@@ -1,0 +1,5 @@
+package-as: Freewood-Pet
+
+ignore:
+  - tests
+  - CHANGELOG.md
