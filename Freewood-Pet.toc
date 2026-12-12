@@ -6,6 +6,7 @@
 ## Version: 0.3.5
 ## Dependencies: Freewood-Core
 ## IconTexture: Interface\Icons\Ability_Hunter_BeastTaming
+## X-Curse-Project-ID: 1783330
 ## X-Wago-ID: nGv9m5Kx
 
 Locales.lua
